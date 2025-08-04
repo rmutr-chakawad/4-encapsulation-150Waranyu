@@ -26,5 +26,7 @@ public class TestPizza1150 {
         System.out.println("ราคาพิซซ่าที่หราหรู เป็นจำนวนเงินทั้งหมด " + myPizza.getPrice() + " บาท");
 
         scanner.close();
+
+        //แก้ไขเพิ่มเติม
     }
 }
